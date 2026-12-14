@@ -12,6 +12,19 @@ Convierte vuestro chat de WhatsApp y vuestras fotos en un **"Wrapped" del año e
 
 **Guías:** [Cómo se usa, paso a paso](docs/USO.md) · [Instalación en cada herramienta](docs/INSTALACION.md) · [Ejemplo completo: Marta y Hugo](examples/marta-y-hugo/README.md)
 
+## Índice
+
+- [Qué necesitas](#qué-necesitas)
+- [Instalación](#instalación)
+  - [En Claude (claude.ai, app de escritorio o móvil)](#en-claude-claudeai-app-de-escritorio-o-móvil)
+  - [En Claude Code, Codex, Cursor, Gemini CLI y otros agentes](#en-claude-code-codex-cursor-gemini-cli-y-otros-agentes)
+  - [Manual](#manual)
+- [Para el mejor resultado: dos modelos](#para-el-mejor-resultado-dos-modelos)
+- [Privacidad](#privacidad)
+- [Qué incluye](#qué-incluye)
+- [Créditos y licencias](#créditos-y-licencias)
+- Más: [Cómo se usa](docs/USO.md) · [Instalación detallada](docs/INSTALACION.md) · [Ejemplo de Marta y Hugo](examples/marta-y-hugo/README.md)
+
 ## Qué necesitas
 
 | | |
