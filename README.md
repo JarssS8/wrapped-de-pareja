@@ -10,7 +10,7 @@ Convierte vuestro chat de WhatsApp y vuestras fotos en un **"Wrapped" del año e
 
 <sub>Demo hecha con la skill para una pareja inventada (Marta y Hugo), un chat generado y fotos de stock de Unsplash. Toca la derecha para avanzar, la izquierda para volver y mantén pulsado para pausar.</sub>
 
-**Guías:** [Cómo se usa, paso a paso](docs/USO.md) · [Instalación en cada herramienta](docs/INSTALACION.md)
+**Guías:** [Cómo se usa, paso a paso](docs/USO.md) · [Instalación en cada herramienta](docs/INSTALACION.md) · [Ejemplo completo: Marta y Hugo](examples/marta-y-hugo/README.md)
 
 ## Qué necesitas
 

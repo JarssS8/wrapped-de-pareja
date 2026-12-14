@@ -1,6 +1,6 @@
 # Cómo se usa, paso a paso
 
-Para ver cómo queda antes de empezar: [la demo en vivo](https://claude.ai/artifact/NhkeXK4fUxAAvbFRFoaten).
+Para ver cómo queda antes de empezar: [la demo en vivo](https://claude.ai/artifact/NhkeXK4fUxAAvbFRFoaten). Para ver un caso entero, con entrada, conversación, las dos pasadas y el resultado: [ejemplo de Marta y Hugo](../examples/marta-y-hugo/README.md).
 
 ## 1. Prepara tus cosas (10 minutos)
 

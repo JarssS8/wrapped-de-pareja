@@ -1,0 +1,228 @@
+{
+ "_comment": "Answers from respuestas_usuario.md (simulated user). Items marked _assumed were not covered and were chosen by the agent.",
+ "lang": "es",
+ "people": [
+  "Marta",
+  "Hugo"
+ ],
+ "author": "Hugo",
+ "year": 2026,
+ "period": "year",
+ "relationship_start": {
+  "date": "2024-10-03",
+  "story": "Se conocieron en un concierto: ella le pisó. El primer mensaje fue el 3 de octubre de 2024."
+ },
+ "first_messages": [
+  {
+   "who": "Hugo",
+   "text": "Hola! Eres la del concierto del sábado?",
+   "time": "21:14",
+   "approved": true
+  },
+  {
+   "who": "Marta",
+   "text": "Jajaja sí, la que te pisó 😅",
+   "time": "21:16",
+   "approved": true
+  },
+  {
+   "who": "Hugo",
+   "text": "Pues pisas fuerte, que lo sepas",
+   "time": "21:17",
+   "approved": true
+  }
+ ],
+ "chat_note": "spoiler: aún no se ha quitado el pisotón",
+ "chat_caption": "Tres mensajes y ya no hubo marcha atrás.",
+ "home": {
+  "name": "Casa",
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "_assumed": "home town not given; Madrid used as start of the map route (ask the user)"
+ },
+ "trips": [
+  {
+   "place": "Sierra Nevada",
+   "month": 1,
+   "lat": 37.0954,
+   "lon": -3.3986,
+   "country": "Spain",
+   "photos_folder": "sierra nevada enero",
+   "title": "Sierra Nevada",
+   "text": "El año empezó en lo alto, con forfait y por encima de las nubes.",
+   "layout": "hero",
+   "_layout_final": "full"
+  },
+  {
+   "place": "Madrid",
+   "month": 2,
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "country": "Spain",
+   "photos_folder": "madrid san valentin febrero",
+   "title": "San Valentín en Madrid",
+   "text": "Cena de San Valentín y el mes que más nos escribimos.",
+   "layout": "hero"
+  },
+  {
+   "place": "Picos de Europa",
+   "month": 3,
+   "lat": 43.1969,
+   "lon": -4.8506,
+   "country": "Spain",
+   "photos_folder": "picos de europa marzo",
+   "title": "Picos de Europa",
+   "text": "Hostal de montaña, niebla y mucho verde.",
+   "layout": "hero",
+   "_layout_final": "full"
+  },
+  {
+   "place": "Capadocia",
+   "month": 4,
+   "lat": 38.6431,
+   "lon": 34.8289,
+   "country": "Turkey",
+   "photos_folder": "capadocia abril",
+   "title": "Capadocia",
+   "text": "Globo aerostático incluido, en un cielo lleno de globos.",
+   "layout": "hero"
+  },
+  {
+   "place": "Asturias",
+   "month": 5,
+   "lat": 43.3614,
+   "lon": -5.8593,
+   "country": "Spain",
+   "photos_folder": "asturias puente colgante mayo",
+   "title": "Asturias",
+   "text": "Un puente colgante y ni un paso atrás.",
+   "layout": "hero",
+   "_layout_final": "full"
+  },
+  {
+   "place": "Venecia",
+   "month": 6,
+   "lat": 45.4408,
+   "lon": 12.3155,
+   "country": "Italy",
+   "photos_folder": "venecia junio",
+   "title": "Venecia",
+   "text": "Góndola incluida. El gondolero no salió en todas las fotos.",
+   "layout": "duo"
+  },
+  {
+   "place": "Lago de Sanabria",
+   "month": 7,
+   "lat": 42.1219,
+   "lon": -6.7186,
+   "country": "Spain",
+   "photos_folder": "lago de sanabria julio",
+   "title": "Lago de Sanabria",
+   "text": "Kayak incluido. Remamos a la par, más o menos.",
+   "layout": "arches"
+  },
+  {
+   "place": "Cádiz",
+   "month": 8,
+   "lat": 36.5271,
+   "lon": -6.2886,
+   "country": "Spain",
+   "photos_folder": "cadiz agosto",
+   "title": "Cádiz",
+   "text": "Chiringuito, puesta de sol y nada más que hacer.",
+   "layout": "hero"
+  },
+  {
+   "place": "Lisboa",
+   "month": 9,
+   "lat": 38.7223,
+   "lon": -9.1393,
+   "country": "Portugal",
+   "photos_folder": "lisboa septiembre",
+   "title": "Lisboa",
+   "text": "Cuestas, calles blancas y, cómo no, mercadillo.",
+   "layout": "hero",
+   "_layout_final": "full"
+  },
+  {
+   "place": "Étretat",
+   "month": 10,
+   "lat": 49.7075,
+   "lon": 0.2042,
+   "country": "France",
+   "photos_folder": "etretat octubre",
+   "title": "Étretat",
+   "text": "Acantilados en Normandía y casa rural para recuperarse.",
+   "layout": "hero"
+  },
+  {
+   "place": "Galicia",
+   "month": 12,
+   "lat": 42.8782,
+   "lon": -8.5448,
+   "country": "Spain",
+   "photos_folder": "ruta camper galicia diciembre",
+   "title": "Galicia en camper",
+   "text": "Noviembre sin maleta. Diciembre, en furgoneta por Galicia.",
+   "layout": "hero",
+   "_layout_final": "full"
+  }
+ ],
+ "nicknames": [
+  {
+   "word": "Osito",
+   "by": "Marta",
+   "to": "Hugo"
+  },
+  {
+   "word": "Martita",
+   "by": "Hugo",
+   "to": "Marta"
+  }
+ ],
+ "facts": [
+  {
+   "type": "fact",
+   "kicker": "Datos que no salen del chat",
+   "value": 12,
+   "heading": "cafés de domingo en el mismo bar",
+   "sticker": "lo de siempre"
+  },
+  {
+   "type": "fact",
+   "kicker": "Y en casa",
+   "value": 4,
+   "heading": "plantas adoptadas y 3 siguen vivas",
+   "sticker": "RIP a la cuarta"
+  }
+ ],
+ "next_trip": {
+  "place": "Japón",
+  "date": "2027-04-15",
+  "extra": "abril 2027",
+  "icon": "plane"
+ },
+ "song": {
+  "title": "Hasta la raíz",
+  "artist": "Natalia Lafourcade",
+  "url": "https://open.spotify.com/search/hasta%20la%20raiz%20natalia%20lafourcade"
+ },
+ "synth": true,
+ "dedication": {
+  "heading": "Gracias por este año,",
+  "accent": "Martita.",
+  "text": "Por todos los que vienen.",
+  "signature": "Hugo"
+ },
+ "final_photo": {
+  "id": 1,
+  "pos": "52% 32%"
+ },
+ "theme": {
+  "preset": "nuestro"
+ },
+ "surprise": true,
+ "output": [
+  "html"
+ ]
+}

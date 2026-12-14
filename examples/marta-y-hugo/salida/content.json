@@ -1,0 +1,879 @@
+{
+ "lang": "es",
+ "year": "2026",
+ "title": "Marta y Hugo 2026",
+ "people": [
+  {
+   "name": "Marta"
+  },
+  {
+   "name": "Hugo"
+  }
+ ],
+ "theme": {
+  "preset": "nuestro"
+ },
+ "music": {
+  "song": {
+   "title": "Hasta la raíz",
+   "artist": "Natalia Lafourcade",
+   "url": "https://open.spotify.com/search/hasta%20la%20raiz%20natalia%20lafourcade"
+  },
+  "synth": true
+ },
+ "_facts_used": [
+  "audio",
+  "laughs",
+  "love",
+  "love_strong",
+  "messages",
+  "miss_you",
+  "night",
+  "opens",
+  "pet",
+  "reply",
+  "sorry",
+  "starts",
+  "sticker",
+  "words"
+ ],
+ "stories": [
+  {
+   "type": "intro",
+   "title_a": "Marta",
+   "title_b": "Hugo",
+   "year": "2026",
+   "and": "y",
+   "photos": [
+    {
+     "id": 3,
+     "pos": "70% 50%",
+     "alt": "Globos sobre Capadocia"
+    },
+    {
+     "id": 5,
+     "pos": "45% 55%",
+     "alt": "En góndola en Venecia"
+    },
+    {
+     "id": 10,
+     "pos": "45% 45%",
+     "alt": "Paseando por Lisboa"
+    },
+    {
+     "id": 12,
+     "pos": "50% 28%",
+     "alt": "Riendo junto a la camper"
+    },
+    {
+     "id": 9,
+     "pos": "50% 45%",
+     "alt": "Atardecer en Cádiz"
+    }
+   ],
+   "bg": "tan"
+  },
+  {
+   "type": "chat",
+   "kicker": "Así empezó todo",
+   "heading": "3 de octubre\n2024",
+   "me": "Hugo",
+   "contact": {
+    "name": "Marta",
+    "status": "en línea"
+   },
+   "messages": [
+    {
+     "who": "Hugo",
+     "text": "Hola! Eres la del concierto del sábado?",
+     "time": "21:14",
+     "approved": true
+    },
+    {
+     "who": "Marta",
+     "text": "Jajaja sí, la que te pisó 😅",
+     "time": "21:16",
+     "approved": true
+    },
+    {
+     "who": "Hugo",
+     "text": "Pues pisas fuerte, que lo sepas",
+     "time": "21:17",
+     "approved": true
+    }
+   ],
+   "note": "spoiler: aún no se ha quitado el pisotón",
+   "caption": "Tres mensajes y ya no hubo marcha atrás.",
+   "bg": "cob"
+  },
+  {
+   "type": "counter",
+   "kicker": "Desde el primer mensaje han pasado",
+   "since": "2024-10-03",
+   "accent": "y contando",
+   "sticker": "y los que\nnos quedan",
+   "card": {
+    "kicker": "El primer «te amo»",
+    "text": "4 de octubre de 2024,\na las 9:20."
+   },
+   "bg": "lem"
+  },
+  {
+   "type": "bignum",
+   "kicker": "En 2026 nos mandamos",
+   "value": 43356,
+   "unit": "mensajes",
+   "text": "Unos **126 al día**, repartidos en **344 días** distintos.",
+   "split": {
+    "kicker": "Más de 100.000 palabras",
+    "a": {
+     "label": "Marta",
+     "value": 52132
+    },
+    "b": {
+     "label": "Hugo",
+     "value": 49865
+    },
+    "note": "Una novela entera, pero con más emojis."
+   },
+   "bg": "ink"
+  },
+  {
+   "type": "versus",
+   "kicker": "¿Quién escribe más?",
+   "heading": "Marta gana\npor la mínima",
+   "a": {
+    "name": "Marta",
+    "value": 22101
+   },
+   "b": {
+    "name": "Hugo",
+    "value": 21255
+   },
+   "note": "846 mensajes de ventaja en todo el año. Hugo pide revisión.",
+   "bg": "pink",
+   "twist": {
+    "kicker": "Pero ojo",
+    "heading": "En vídeos manda *Hugo*",
+    "split": {
+     "a": {
+      "label": "Marta",
+      "value": 626
+     },
+     "b": {
+      "label": "Hugo",
+      "value": 670
+     }
+    },
+    "note": "44 más que Marta. Algo es algo."
+   }
+  },
+  {
+   "type": "months",
+   "kicker": "El mes más intenso",
+   "heading": "Febrero",
+   "value": 7326,
+   "unit": "mensajes",
+   "bars": [
+    {
+     "label": "E",
+     "value": 3650
+    },
+    {
+     "label": "F",
+     "value": 7326
+    },
+    {
+     "label": "M",
+     "value": 3400
+    },
+    {
+     "label": "A",
+     "value": 3290
+    },
+    {
+     "label": "M",
+     "value": 3400
+    },
+    {
+     "label": "J",
+     "value": 3760
+    },
+    {
+     "label": "J",
+     "value": 3250
+    },
+    {
+     "label": "A",
+     "value": 3870
+    },
+    {
+     "label": "S",
+     "value": 3490
+    },
+    {
+     "label": "O",
+     "value": 3540
+    },
+    {
+     "label": "N",
+     "value": 3400
+    },
+    {
+     "label": "D",
+     "value": 980
+    }
+   ],
+   "record": {
+    "kicker": "Día récord",
+    "date": "2026-02-10",
+    "value": 484,
+    "highlight": [
+     "2026-02-12",
+     "2026-02-18",
+     "2026-02-27",
+     "2026-02-02"
+    ],
+    "text": "mensajes el 10 de febrero. Uno cada 3 minutos."
+   },
+   "note": "Los cinco días con más mensajes del año, todos en febrero. Cosas de San Valentín.",
+   "bg": "tan"
+  },
+  {
+   "type": "streak",
+   "kicker": "La racha más larga",
+   "value": 344,
+   "heading": "días seguidos escribiéndonos",
+   "from_label": "1 de enero",
+   "to_label": "10 de diciembre",
+   "note": "Del 1 de enero al día que exporté el chat. Ni uno en blanco.",
+   "bg": "cob"
+  },
+  {
+   "type": "weekdays",
+   "kicker": "Cuándo hablamos",
+   "heading": "Los lunes\nno callamos",
+   "days": [
+    {
+     "label": "L",
+     "value": 8204
+    },
+    {
+     "label": "M",
+     "value": 7408
+    },
+    {
+     "label": "X",
+     "value": 7734
+    },
+    {
+     "label": "J",
+     "value": 7886
+    },
+    {
+     "label": "V",
+     "value": 7748
+    },
+    {
+     "label": "S",
+     "value": 2280
+    },
+    {
+     "label": "D",
+     "value": 2096
+    }
+   ],
+   "sticker": "poco chat:\nestamos\njuntos",
+   "note": "Sábados y domingos el chat cae a menos de un tercio.",
+   "bg": "lem"
+  },
+  {
+   "type": "clock",
+   "kicker": "A qué hora",
+   "heading": "Hora punta:",
+   "accent": "las 12 h",
+   "hours": [
+    2487,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2590,
+    2556,
+    2588,
+    2589,
+    5148,
+    5085,
+    2537,
+    0,
+    2568,
+    2518,
+    2596,
+    0,
+    2516,
+    2523,
+    2499,
+    2556
+   ],
+   "center": "12:00",
+   "center_sub": "5.148 mensajes",
+   "legend": [
+    "De día",
+    "De madrugada",
+    "El pico"
+   ],
+   "note": "Cada barra es una hora, con todo el año sumado. De la 1 a las 8: **cero mensajes**. Ahí sí dormimos.",
+   "bg": "ink"
+  },
+  {
+   "type": "phrases",
+   "kicker": "La palabra del año",
+   "word": "amor",
+   "count": 2921,
+   "count_unit": "veces",
+   "names": [
+    "Marta",
+    "Hugo"
+   ],
+   "rows": [
+    {
+     "label": "«amor»",
+     "a": 1493,
+     "b": 1428
+    },
+    {
+     "label": "«te amo»",
+     "a": 483,
+     "b": 507
+    },
+    {
+     "label": "«te quiero»",
+     "a": 509,
+     "b": 452
+    },
+    {
+     "label": "«te echo de menos»",
+     "a": 503,
+     "b": 451
+    }
+   ],
+   "note": "«Amor» lo dice más Marta. «Te amo», Hugo, por 24.",
+   "bg": "pink"
+  },
+  {
+   "type": "words",
+   "kicker": "Nuestro año en palabras",
+   "heading": "Lo que más\nnos dijimos",
+   "words": [
+    [
+     "amor",
+     2921
+    ],
+    [
+     "mañana",
+     2920
+    ],
+    [
+     "mira",
+     1923
+    ],
+    [
+     "gracias",
+     1027
+    ],
+    [
+     "juntos",
+     997
+    ],
+    [
+     "mercadillo",
+     992
+    ],
+    [
+     "reventado",
+     959
+    ],
+    [
+     "pizza",
+     912
+    ]
+   ],
+   "note": "«Mercadillo», 992 veces. No preguntéis.",
+   "bg": "lem"
+  },
+  {
+   "type": "awards",
+   "kicker": "Los premios del año",
+   "heading": "Y el premio\nes para…",
+   "items": [
+    {
+     "icon": "sun",
+     "title": "Buenos días de oro",
+     "winner": "Marta",
+     "value": "184",
+     "text": "mañanas abriendo el chat. Hugo, 160. Ella da los buenos días.",
+     "_fact": "opens"
+    },
+    {
+     "icon": "moon",
+     "title": "Búho del año",
+     "winner": "Marta",
+     "value": "1.274",
+     "text": "mensajes pasada la medianoche. Hugo, 1.213. Empate técnico.",
+     "_fact": "night"
+    },
+    {
+     "icon": "ja",
+     "title": "Más risas escritas",
+     "winner": "Marta",
+     "value": "1.438",
+     "text": "risas escritas, casi todas «jaja». Hugo se queda en 1.382.",
+     "_fact": "laughs"
+    }
+   ],
+   "bg": "cob"
+  },
+  {
+   "type": "emoji",
+   "kicker": "Nuestro emoji del año",
+   "emoji": "🧡",
+   "count": 7674,
+   "unit": "veces",
+   "accent": "este año",
+   "bg": "milk",
+   "card": {
+    "value": 7536,
+    "prefix": "😂",
+    "text": "veces. Plata, con el ❤️ a solo 6."
+   }
+  },
+  {
+   "type": "quiz",
+   "kicker": "Test de pareja: ¿quién…?",
+   "options": [
+    "Marta",
+    "Hugo"
+   ],
+   "questions": [
+    {
+     "q": "¿Quién empieza más conversaciones?",
+     "answer": "Marta",
+     "explain": "Marta, 196. Hugo, 173.",
+     "_fact": "starts"
+    },
+    {
+     "q": "¿Quién pide más perdón?",
+     "answer": "Hugo",
+     "explain": "Hugo, 486. Marta, 482. Por cuatro.",
+     "_fact": "sorry"
+    },
+    {
+     "q": "¿Quién pagó el globo en Capadocia?",
+     "answer": "Marta",
+     "explain": "Marta. Lo dice el Tricount.",
+     "_fact": "tricount_globo"
+    },
+    {
+     "q": "¿Quién pagó la furgoneta camper?",
+     "answer": "Hugo",
+     "explain": "Hugo. También lo dice el Tricount.",
+     "_fact": "tricount_camper"
+    }
+   ],
+   "messages": {
+    "sub_bad": "Con 43.356 mensajes, normal que se escape algo."
+   },
+   "bg": "tan"
+  },
+  {
+   "type": "map",
+   "kicker": "Nuestro mapa de 2026",
+   "heading": "__11 escapadas,__\n5 países",
+   "places": [
+    {
+     "name": "Madrid",
+     "lat": 40.4168,
+     "lon": -3.7038,
+     "label_pos": "right"
+    },
+    {
+     "name": "Sierra Nevada",
+     "lat": 37.0954,
+     "lon": -3.3986,
+     "label_pos": "right"
+    },
+    {
+     "name": "Picos de Europa",
+     "lat": 43.1969,
+     "lon": -4.8506,
+     "label_pos": "right"
+    },
+    {
+     "name": "Capadocia",
+     "lat": 38.6431,
+     "lon": 34.8289,
+     "label_pos": "above"
+    },
+    {
+     "name": "Asturias",
+     "lat": 43.3614,
+     "lon": -5.8593,
+     "label": false
+    },
+    {
+     "name": "Venecia",
+     "lat": 45.4408,
+     "lon": 12.3155,
+     "label_pos": "right"
+    },
+    {
+     "name": "Lago de Sanabria",
+     "lat": 42.1219,
+     "lon": -6.7186,
+     "label": false
+    },
+    {
+     "name": "Cádiz",
+     "lat": 36.5271,
+     "lon": -6.2886,
+     "label_pos": "left"
+    },
+    {
+     "name": "Lisboa",
+     "lat": 38.7223,
+     "lon": -9.1393,
+     "label_pos": "left"
+    },
+    {
+     "name": "Étretat",
+     "lat": 49.7075,
+     "lon": 0.2042,
+     "label_pos": "right"
+    },
+    {
+     "name": "Galicia",
+     "lat": 42.8782,
+     "lon": -8.5448,
+     "label_pos": "left"
+    }
+   ],
+   "bg": "ink",
+   "country_names": {
+    "Spain": "España",
+    "Turkey": "Turquía",
+    "Italy": "Italia",
+    "Portugal": "Portugal",
+    "France": "Francia"
+   },
+   "_note": "home town not given by user: route starts in Madrid (assumed). Madrid (Feb trip) shares the start point."
+  },
+  {
+   "type": "photos",
+   "month": "Enero",
+   "title": "Sierra Nevada",
+   "text": "El año empezó en lo alto, con forfait y por encima de las nubes.",
+   "layout": "full",
+   "photos": [
+    {
+     "id": 0,
+     "pos": "45% 60%",
+     "alt": "Dos siluetas sobre las nubes en Sierra Nevada"
+    }
+   ],
+   "_folder": "sierra nevada enero",
+   "_ids_in_folder": [
+    0
+   ],
+   "bg": "pink"
+  },
+  {
+   "type": "photos",
+   "month": "Febrero",
+   "title": "San Valentín en Madrid",
+   "text": "Cena de San Valentín y el mes que más nos escribimos.",
+   "layout": "hero",
+   "photos": [
+    {
+     "id": 1,
+     "pos": "52% 32%",
+     "alt": "Beso en la frente en Madrid"
+    }
+   ],
+   "_folder": "madrid san valentin febrero",
+   "_ids_in_folder": [
+    1
+   ],
+   "bg": "lem",
+   "deco": "hearts"
+  },
+  {
+   "type": "photos",
+   "month": "Marzo",
+   "title": "Picos de Europa",
+   "text": "Hostal de montaña, niebla y mucho verde.",
+   "layout": "full",
+   "photos": [
+    {
+     "id": 2,
+     "pos": "50% 62%",
+     "alt": "Mirando la niebla en Picos de Europa"
+    }
+   ],
+   "_folder": "picos de europa marzo",
+   "_ids_in_folder": [
+    2
+   ],
+   "bg": "tan"
+  },
+  {
+   "type": "photos",
+   "month": "Abril",
+   "title": "Capadocia",
+   "text": "En globo, entre un cielo lleno de globos.",
+   "layout": "hero",
+   "photos": [
+    {
+     "id": 3,
+     "pos": "60% 55%",
+     "alt": "Globos sobre Capadocia"
+    }
+   ],
+   "_folder": "capadocia abril",
+   "_ids_in_folder": [
+    3
+   ],
+   "bg": "milk"
+  },
+  {
+   "type": "photos",
+   "month": "Mayo",
+   "title": "Asturias",
+   "text": "Un puente colgante y ni un paso atrás.",
+   "layout": "full",
+   "photos": [
+    {
+     "id": 4,
+     "pos": "48% 55%",
+     "alt": "En un puente colgante en Asturias"
+    }
+   ],
+   "_folder": "asturias puente colgante mayo",
+   "_ids_in_folder": [
+    4
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "photos",
+   "month": "Junio",
+   "title": "Venecia",
+   "text": "Paseo en góndola. El gondolero no salió en todas las fotos.",
+   "layout": "duo",
+   "photos": [
+    {
+     "id": 5,
+     "pos": "44% 55%",
+     "alt": "En góndola en Venecia"
+    },
+    {
+     "id": 6,
+     "pos": "40% 58%",
+     "alt": "Góndola con gondolero"
+    }
+   ],
+   "_folder": "venecia junio",
+   "_ids_in_folder": [
+    5,
+    6
+   ],
+   "bg": "cob"
+  },
+  {
+   "type": "photos",
+   "month": "Julio",
+   "title": "Lago de Sanabria",
+   "text": "Kayak incluido. Remamos a la par, más o menos.",
+   "layout": "postcards",
+   "photos": [
+    {
+     "id": 8,
+     "pos": "60% 45%",
+     "alt": "Sentados en una roca junto al lago"
+    },
+    {
+     "id": 7,
+     "pos": "30% 70%",
+     "alt": "En kayak en el lago de Sanabria"
+    }
+   ],
+   "_folder": "lago de sanabria julio",
+   "_ids_in_folder": [
+    7,
+    8
+   ],
+   "bg": "pink",
+   "stamps": [
+    null,
+    {
+     "text": "LAGO DE SANABRIA",
+     "mid": "JUL"
+    }
+   ]
+  },
+  {
+   "type": "photos",
+   "month": "Agosto",
+   "title": "Cádiz",
+   "text": "Chiringuito, puesta de sol y nada más que hacer.",
+   "layout": "hero",
+   "photos": [
+    {
+     "id": 9,
+     "pos": "50% 75%",
+     "alt": "Atardecer en Cádiz"
+    }
+   ],
+   "_folder": "cadiz agosto",
+   "_ids_in_folder": [
+    9
+   ],
+   "bg": "lem",
+   "sticker": "heart"
+  },
+  {
+   "type": "photos",
+   "month": "Septiembre",
+   "title": "Lisboa",
+   "text": "Cuestas, calles blancas y, cómo no, mercadillo.",
+   "layout": "full",
+   "photos": [
+    {
+     "id": 10,
+     "pos": "45% 50%",
+     "alt": "Paseando por Lisboa"
+    }
+   ],
+   "_folder": "lisboa septiembre",
+   "_ids_in_folder": [
+    10
+   ],
+   "bg": "tan"
+  },
+  {
+   "type": "photos",
+   "month": "Octubre",
+   "title": "Étretat",
+   "text": "Acantilados en Normandía y casa rural para recuperarse.",
+   "layout": "hero",
+   "photos": [
+    {
+     "id": 11,
+     "pos": "45% 60%",
+     "alt": "Mirando el paisaje en Étretat"
+    }
+   ],
+   "_folder": "etretat octubre",
+   "_ids_in_folder": [
+    11
+   ],
+   "bg": "milk",
+   "deco": "leaves"
+  },
+  {
+   "type": "photos",
+   "month": "Diciembre",
+   "title": "Galicia en camper",
+   "text": "Noviembre sin maleta. Diciembre, en furgoneta por Galicia.",
+   "layout": "hero",
+   "photos": [
+    {
+     "id": 12,
+     "pos": "50% 28%",
+     "alt": "Riendo junto a la camper en Galicia"
+    }
+   ],
+   "_folder": "ruta camper galicia diciembre",
+   "_ids_in_folder": [
+    12
+   ],
+   "bg": "tan",
+   "sticker": "spark"
+  },
+  {
+   "type": "fact",
+   "kicker": "Datos que no salen del chat",
+   "value": 12,
+   "heading": "cafés de domingo en el mismo bar",
+   "sticker": "lo de\nsiempre",
+   "bg": "pink",
+   "text": "Sale a uno al mes. Para 2027 hay margen de mejora."
+  },
+  {
+   "type": "ring",
+   "kicker": "Y en casa",
+   "value": 75,
+   "heading": "4 plantas adoptadas y 3 siguen vivas",
+   "note": "RIP a la cuarta. Lo intentó.",
+   "icon": "heart",
+   "bg": "ink"
+  },
+  {
+   "type": "receipt",
+   "kicker": "Gastos compartidos de 2026",
+   "value": 14,
+   "heading": "gastos apuntados",
+   "icons": 9,
+   "title": "Tricount de Marta y Hugo",
+   "lines": [
+    {
+     "label": "Viajes",
+     "value": "1.120,40 €"
+    },
+    {
+     "label": "Ocio",
+     "value": "605,60 €"
+    },
+    {
+     "label": "Comida",
+     "value": "417,80 €"
+    },
+    {
+     "label": "Gasto medio",
+     "value": "153,13 €"
+    }
+   ],
+   "total": {
+    "label": "Total",
+    "value": "2.143,80 €"
+   },
+   "footer": "el más caro: el vuelo a Capadocia",
+   "bg": "pink"
+  },
+  {
+   "type": "countdown",
+   "kicker": "Y lo que viene",
+   "heading": "Próximo destino",
+   "word": "Japón",
+   "pill": "abril 2027",
+   "date": "2027-04-15",
+   "text": "para el 15 de abril. Ve haciendo la maleta, Martita.",
+   "icon": "plane",
+   "bg": "cob"
+  },
+  {
+   "type": "final",
+   "photo": {
+    "id": 1,
+    "pos": "52% 32%",
+    "alt": "Marta y Hugo"
+   },
+   "heading": "Gracias por este año,",
+   "accent": "Martita.",
+   "text": "Por todos los que vienen.",
+   "signature": "Hugo"
+  }
+ ]
+}
