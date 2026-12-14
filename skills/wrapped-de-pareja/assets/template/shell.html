@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="claude:search" content="{{SEARCH}}">
+<meta name="theme-color" content="{{THEME_COLOR}}">
+{{FONT_LINKS}}
+<style>
+{{ROOT_CSS}}
+{{CSS}}
+</style>
+</head>
+<body>
+{{SYMBOLS}}
+<main id="app">
+<div id="bars" aria-hidden="true"></div><div id="pz" aria-hidden="true"></div>
+<button id="mute" type="button"><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 9l6 6M22 9l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+<div id="stories" data-dir="f"></div>
+<button class="nav" id="prev">&lt;</button><button class="nav" id="next">&gt;</button>
+<p class="sr" id="live" aria-live="polite"></p>
+</main>
+<script>
+window.WRAPPED={{DATA}};
+{
+{{JS}}
+}
+</script>
+</body>
+</html>

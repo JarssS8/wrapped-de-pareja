@@ -1,0 +1,37 @@
+{
+ "_comment": "Synthetic demo answers to references/intake.md. Ana y Leo do not exist.",
+ "lang": "es",
+ "people": ["Ana", "Leo"],
+ "author": "Leo",
+ "year": 2026,
+ "period": "year",
+ "relationship_start": {"date": "2025-03-14", "story": "Se conocieron en un concierto; ella llevaba una camiseta amarilla."},
+ "first_messages": [
+  {"who": "Ana", "text": "Hola! soy Ana, la del concierto 🙈", "time": "19:02", "approved": true},
+  {"who": "Leo", "text": "Hola Ana! Claro que me acuerdo, la de la camiseta amarilla", "time": "19:05", "approved": true},
+  {"who": "Ana", "text": "jajaja esa misma", "time": "19:07", "approved": true},
+  {"who": "Leo", "text": "Pues ya tienes mi número. Úsalo bien", "time": "19:09", "approved": true}
+ ],
+ "chat_note": "spoiler: repetimos",
+ "chat_caption": "Cuatro mensajes y ya no paramos.",
+ "home": {"name": "Casa", "lat": 39.47, "lon": -0.38},
+ "trips": [
+  {"place": "Sierra Nevada", "month": 1, "lat": 37.09, "lon": -3.39, "country": "Spain", "photos_folder": "nieve enero", "title": "Sierra Nevada", "text": "Primera vez esquiando juntos. Más caídas que bajadas.", "layout": "duo"},
+  {"place": "Lisboa", "month": 4, "lat": 38.72, "lon": -9.14, "country": "Portugal", "photos_folder": "lisboa abril", "title": "Lisboa", "text": "Tranvía 28, pastéis de nata y cuestas infinitas."},
+  {"place": "Cabo de Gata", "month": 7, "lat": 36.72, "lon": -2.19, "country": "Spain", "photos_folder": "playa julio", "title": "Cabo de Gata", "text": "Agua transparente y cero cobertura.", "layout": "arches"},
+  {"place": "Zaragoza", "month": 9, "lat": 41.65, "lon": -0.88, "country": "Spain", "photos_folder": "conciertos septiembre", "title": "Zaragoza", "text": "Dos conciertos en un fin de semana.", "layout": "duo"},
+  {"place": "Viena", "month": 11, "lat": 48.21, "lon": 16.37, "country": "Austria", "photos_folder": "viena noviembre", "title": "Viena", "text": "Palacios, tarta Sacher y frío del bueno."}
+ ],
+ "nicknames": [{"word": "peque", "by": "Ana", "to": "Leo"}],
+ "facts": [
+  {"type": "ring", "kicker": "Noches de peli", "value": 64, "heading": "de los viernes acabaron", "accent": "con peli y manta", "note": "El otro 36 % ganó el sofá sin peli."},
+  {"type": "ticket", "pill": "Septiembre", "heading": "Dos entradas, cero dudas.", "venue": "Sala imaginaria · Zaragoza", "artist": "La Banda\nInventada", "date_line": "Sábado 12 de septiembre · 21:00", "meta": "2 entradas", "stamp": {"text": "ASISTIDO", "sub": "y cantado a gritos", "kind": "attended"}, "after_heading": "Afónicos dos días.", "after_text": "Mereció la pena cada canción."}
+ ],
+ "next_trip": {"place": "Roma", "date": "2027-03-20", "extra": "+ Florencia", "icon": "plane"},
+ "song": {"title": "Clair de Lune", "artist": "Debussy", "url": "https://open.spotify.com/search/clair%20de%20lune%20debussy"},
+ "synth": true,
+ "dedication": {"heading": "Gracias por este 2026,", "accent": "Ana.", "text": "Por todos los que vienen. Te quiero.", "signature": "Leo"},
+ "theme": {"preset": "nuestro"},
+ "surprise": true,
+ "output": ["html", "artifact"]
+}
