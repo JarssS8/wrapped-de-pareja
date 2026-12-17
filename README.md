@@ -2,6 +2,10 @@
 
 [Demo](https://claude.ai/artifact/NhkeXK4fUxAAvbFRFoaten) · [Qué necesitas](#qué-necesitas) · [Instalación](#instalación) · [Modelos](#para-el-mejor-resultado-dos-modelos) · [Privacidad](#privacidad) · [Qué incluye](#qué-incluye) · [Cómo se usa](docs/USO.md) · [Ejemplo](examples/marta-y-hugo/README.md) · [Créditos](#créditos-y-licencias)
 
+> **En 3 pasos:** 1) exporta vuestro chat de WhatsApp *sin archivos* · 2) mete vuestras fotos en carpetas tipo `lisboa abril` · 3) instala la skill y dile a tu agente *"Quiero hacer un wrapped de pareja"*.
+>
+> **[⬇️ Descargar la skill (zip)](https://github.com/JarssS8/wrapped-de-pareja/releases/latest/download/wrapped-de-pareja.zip)** · gratis y de código abierto (MIT)
+
 Convierte vuestro chat de WhatsApp y vuestras fotos en un **"Wrapped" del año en historias**, al estilo de los resúmenes anuales: estadísticas del chat, premios de broma, un quiz, un mapa con vuestros viajes, una foto de cada mes y una dedicatoria final. Sale como **una página web** (`index.html` + `img/`) que se abre en cualquier navegador y, si usas Claude, también como artefacto para compartir con un enlace.
 
 *Turn your WhatsApp chat and photos into a Spotify-Wrapped-style "year in review" for your partner. Works with any AI agent that can run Python (Claude, Claude Code, Codex, Cursor…). Spanish and English chats.*
@@ -27,7 +31,7 @@ Si te falta algo, la skill te lo pide paso a paso, de una en una, con instruccio
 ## Instalación
 
 ### En Claude (claude.ai, app de escritorio o móvil)
-1. Descarga `wrapped-de-pareja.zip` desde **[Releases](../../releases)**.
+1. Descarga **[`wrapped-de-pareja.zip`](https://github.com/JarssS8/wrapped-de-pareja/releases/latest/download/wrapped-de-pareja.zip)** (también en [Releases](../../releases)).
 2. Activa **Configuración → Capacidades → Crear y editar archivos** (ejecución de código).
 3. Ve a **Personalizar → Skills → + → Crear skill → Subir una skill** y sube el zip.
 4. Abre un chat nuevo y escribe: *"Quiero hacer un wrapped de pareja"*.
@@ -50,13 +54,15 @@ El original se hizo en dos pasadas y la skill lo recomienda igual:
 | 1. Contenido: preguntas, análisis del chat, datos, fotos, textos | **Claude Opus** | el modelo más potente que tengas |
 | 2. Diseño: capturas, encuadres, ritmo, animación | **Claude Fable** + skill *taste* (`npx skills add Leonxlnx/taste-skill`) | el mejor modelo de diseño que tengas + `references/design.md` |
 
-En el plan gratuito de Claude funciona con Sonnet, en varias sesiones y con un acabado más sencillo.
-
-**Coste de referencia** (prueba con un chat de unos 67.000 mensajes, 13 fotos y un Tricount): unos **385.000 tokens** y unos **27 minutos**. Opus: 174k tokens y 4 min. Fable: 210k tokens y 23 min, casi todo en capturas de pantalla.
+### ¿Cuánto tarda y cuánto gasta?
+- **En mi prueba** (un chat de unos 67.000 mensajes, 13 fotos y un Tricount): unos **27 minutos** y unos **385.000 tokens** en total (Opus: 174k tokens y 4 min · Fable: 210k tokens y 23 min, casi todo en capturas de pantalla).
+- **No son segundos**: el agente te hace preguntas, te pide aprobar las frases del chat y revisa el diseño con capturas.
+- **Plan gratuito de Claude:** funciona con Sonnet, en varias sesiones y con un acabado más sencillo. Con un chat más corto gasta menos.
 
 ## Privacidad
 
-- Todo el análisis se hace en tu máquina o en el entorno de tu agente: la skill no sube el chat a ningún sitio.
+- El chat y las fotos solo los procesa **tu agente** (en tu ordenador, o en el entorno de Claude si usas la app): la skill **no los envía a ningún servicio de terceros**. Ten en cuenta que, al usar Claude u otro agente en la nube, el chat se sube a ese servicio como cualquier archivo que le pases.
+- El chat también es de tu pareja: si no es sorpresa, mejor hacedlo juntos.
 - **Ninguna frase del chat aparece sin tu aprobación**, una a una, y nunca de épocas delicadas.
 - Quita teléfonos, IBAN y números de tarjeta de lo que se muestra.
 - El Wrapped que generas es tuyo: compártelo solo con quien quieras.
@@ -80,3 +86,4 @@ Para probarla sin datos reales: `bash skills/wrapped-de-pareja/examples/demo/run
 - Contornos de países: Natural Earth vía `world-atlas` (ISC).
 - Fotos del ejemplo: Unsplash (licencia Unsplash).
 - La música nunca se incluye: la canción va como enlace y la melodía de fondo es original, generada en la propia página.
+- Proyecto independiente: **no está afiliado a Spotify** ni a WhatsApp. "Wrapped" se usa solo para describir el formato.
