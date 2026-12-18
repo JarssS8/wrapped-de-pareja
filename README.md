@@ -4,7 +4,7 @@
 
 > **En 3 pasos:** 1) exporta vuestro chat de WhatsApp *sin archivos* · 2) mete vuestras fotos en carpetas tipo `lisboa abril` · 3) instala la skill y dile a tu agente *"Quiero hacer un wrapped de pareja"*.
 >
-> **[⬇️ Descargar la skill (zip)](https://github.com/JarssS8/wrapped-de-pareja/releases/latest/download/wrapped-de-pareja.zip)** · gratis y de código abierto (MIT)
+> **[Descargar la skill (zip)](https://github.com/JarssS8/wrapped-de-pareja/releases/latest/download/wrapped-de-pareja.zip)** · gratis y de código abierto (MIT)
 
 Convierte vuestro chat de WhatsApp y vuestras fotos en un **"Wrapped" del año en historias**, al estilo de los resúmenes anuales: estadísticas del chat, premios de broma, un quiz, un mapa con vuestros viajes, una foto de cada mes y una dedicatoria final. Sale como **una página web** (`index.html` + `img/`) que se abre en cualquier navegador y, si usas Claude, también como artefacto para compartir con un enlace.
 
